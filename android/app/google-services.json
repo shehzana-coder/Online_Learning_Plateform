@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "808014119846",
+    "project_id": "speakora-48c46",
+    "storage_bucket": "speakora-48c46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:808014119846:android:ba28a7b5c83bda55540567",
+        "android_client_info": {
+          "package_name": "com.example.myproject"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "808014119846-3v1n3661h3a4evjeu7g9eo9bvmrr72up.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJm2YZIBFVl7XgkY7FspnZutQdTik6El4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "808014119846-3v1n3661h3a4evjeu7g9eo9bvmrr72up.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "808014119846-mss8490bprtaco89dfpmhrl057u768am.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.myproject"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:808014119846:android:0b0d36aed9c09636540567",
+        "android_client_info": {
+          "package_name": "speakora.edu.pk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "808014119846-9gcplvmmv3435m39t32j4a45feonmoks.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "speakora.edu.pk",
+            "certificate_hash": "f34455ef9e3cd10e82030066a8883f7842529978"
+          }
+        },
+        {
+          "client_id": "808014119846-3v1n3661h3a4evjeu7g9eo9bvmrr72up.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJm2YZIBFVl7XgkY7FspnZutQdTik6El4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "808014119846-3v1n3661h3a4evjeu7g9eo9bvmrr72up.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "808014119846-mss8490bprtaco89dfpmhrl057u768am.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.myproject"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
