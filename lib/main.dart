@@ -5,10 +5,13 @@ import 'package:firebase_core/firebase_core.dart';
 
 import 'package:myproject/studentsscreens/ssigninselectionscreen.dart';
 import 'package:myproject/studentsscreens/signupselectionscreen.dart';
+import 'firebase_options.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(); // Firebase initialization
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  ); // Firebase initialization
   runApp(const SpeakoraApp());
 }
 
@@ -118,7 +121,7 @@ class _SplashScreenState extends State<SplashScreen>
 
     _controller.forward();
 
-    Future.delayed(const Duration(seconds: 9), () {
+    Future.delayed(const Duration(seconds: 3), () {
       if (mounted) {
         Navigator.pushReplacement(
           context,
