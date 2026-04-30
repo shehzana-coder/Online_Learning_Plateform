@@ -600,11 +600,15 @@ class _TutorScreenState extends State<TutorScreen> {
                                         children: [
                                           Row(
                                             children: [
-                                              Text(
-                                                tutor['name'],
-                                                style: const TextStyle(
-                                                  fontWeight: FontWeight.bold,
-                                                  fontSize: 18,
+                                              Flexible(
+                                                child: Text(
+                                                  tutor['name'],
+                                                  style: const TextStyle(
+                                                    fontWeight: FontWeight.bold,
+                                                    fontSize: 18,
+                                                  ),
+                                                  overflow:
+                                                      TextOverflow.ellipsis,
                                                 ),
                                               ),
                                               const SizedBox(width: 8),

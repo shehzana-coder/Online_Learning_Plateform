@@ -325,21 +325,27 @@ class _TutorProfileScreenState extends State<TutorProfileScreen> {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Text(
-                                _tutorDetails!['name'],
-                                style: const TextStyle(
-                                  fontSize: 20,
-                                  fontWeight: FontWeight.bold,
+                              Flexible(
+                                child: Text(
+                                  _tutorDetails!['name'],
+                                  style: const TextStyle(
+                                    fontSize: 20,
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                  overflow: TextOverflow.ellipsis,
                                 ),
                               ),
                               const SizedBox(height: 8),
                               Row(
                                 children: [
-                                  Text(
-                                    _tutorDetails!['country'],
-                                    style: const TextStyle(
-                                      fontSize: 14,
-                                      color: Colors.black54,
+                                  Flexible(
+                                    child: Text(
+                                      _tutorDetails!['country'],
+                                      style: const TextStyle(
+                                        fontSize: 14,
+                                        color: Colors.black54,
+                                      ),
+                                      overflow: TextOverflow.ellipsis,
                                     ),
                                   ),
                                   const SizedBox(width: 8),
@@ -356,45 +362,52 @@ class _TutorProfileScreenState extends State<TutorProfileScreen> {
                   const SizedBox(height: 16),
 
                   // Stats Section
-                  Container(
-                    margin: const EdgeInsets.symmetric(horizontal: 16.0),
-                    padding: const EdgeInsets.all(16.0),
-                    decoration: BoxDecoration(
-                      color: Colors.grey[50],
-                      borderRadius: BorderRadius.circular(12),
-                      border: Border.all(color: Colors.grey[200]!),
-                    ),
-                    child: Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                      children: [
-                        _buildStatColumn(
-                          icon: Icons.verified,
-                          label: 'Verified',
-                          iconColor: _tutorDetails!['verified']
-                              ? Colors.green
-                              : Colors.grey,
-                        ),
-                        _buildStatColumn(
-                          icon: Icons.star,
-                          text:
-                              '${_tutorDetails!['rating'].toStringAsFixed(1)}',
-                          label: 'Rating',
-                          iconColor: Colors.amber,
-                        ),
-                        _buildStatColumn(
-                          text:
-                              '\$${_tutorDetails!['price'].toStringAsFixed(0)}',
-                          label: 'Per lesson',
-                        ),
-                        _buildStatColumn(
-                          text: '${_tutorDetails!['reviews']}',
-                          label: 'Reviews',
-                        ),
-                        _buildStatColumn(
-                          text: '${_tutorDetails!['lessons']}',
-                          label: 'Lessons',
-                        ),
-                      ],
+                  SingleChildScrollView(
+                    scrollDirection: Axis.horizontal,
+                    child: Container(
+                      margin: const EdgeInsets.symmetric(horizontal: 16.0),
+                      padding: const EdgeInsets.all(16.0),
+                      decoration: BoxDecoration(
+                        color: Colors.grey[50],
+                        borderRadius: BorderRadius.circular(12),
+                        border: Border.all(color: Colors.grey[200]!),
+                      ),
+                      child: Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                        children: [
+                          _buildStatColumn(
+                            icon: Icons.verified,
+                            label: 'Verified',
+                            iconColor: _tutorDetails!['verified']
+                                ? Colors.green
+                                : Colors.grey,
+                          ),
+                          const SizedBox(width: 20),
+                          _buildStatColumn(
+                            icon: Icons.star,
+                            text:
+                                '${_tutorDetails!['rating'].toStringAsFixed(1)}',
+                            label: 'Rating',
+                            iconColor: Colors.amber,
+                          ),
+                          const SizedBox(width: 20),
+                          _buildStatColumn(
+                            text:
+                                '\$${_tutorDetails!['price'].toStringAsFixed(0)}',
+                            label: 'Per lesson',
+                          ),
+                          const SizedBox(width: 20),
+                          _buildStatColumn(
+                            text: '${_tutorDetails!['reviews']}',
+                            label: 'Reviews',
+                          ),
+                          const SizedBox(width: 20),
+                          _buildStatColumn(
+                            text: '${_tutorDetails!['lessons']}',
+                            label: 'Lessons',
+                          ),
+                        ],
+                      ),
                     ),
                   ),
 

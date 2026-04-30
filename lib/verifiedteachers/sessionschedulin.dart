@@ -485,85 +485,80 @@ class _SessionSchedulingScreenState extends State<SessionSchedulingScreen> {
                                 ),
                               ),
                             ),
-                          Center(
-                            child: Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                SizedBox(
-                                  width:
-                                      MediaQuery.of(context).size.width * 0.4,
-                                  child: ElevatedButton(
-                                    onPressed: _selectedTime != null
-                                        ? () {
-                                            print(
-                                                'Navigating to BookingSessionScreen'); // Debug
-                                            Navigator.push(
-                                              context,
-                                              MaterialPageRoute(
-                                                builder: (context) =>
-                                                    BookingSessionScreen(
-                                                  tutorId: widget.tutorId,
-                                                  date: _selectedDate,
-                                                  time: _selectedTime!,
-                                                  duration: _selectedDuration,
-                                                  tutorDetails: _tutorDetails,
-                                                ),
+                          Column(
+                            children: [
+                              SizedBox(
+                                width: double.infinity,
+                                child: ElevatedButton(
+                                  onPressed: _selectedTime != null
+                                      ? () {
+                                          print(
+                                              'Navigating to BookingSessionScreen'); // Debug
+                                          Navigator.push(
+                                            context,
+                                            MaterialPageRoute(
+                                              builder: (context) =>
+                                                  BookingSessionScreen(
+                                                tutorId: widget.tutorId,
+                                                date: _selectedDate,
+                                                time: _selectedTime!,
+                                                duration: _selectedDuration,
+                                                tutorDetails: _tutorDetails,
                                               ),
-                                            );
-                                          }
-                                        : null,
-                                    style: ElevatedButton.styleFrom(
-                                      backgroundColor: const Color.fromARGB(
-                                          255, 255, 144, 187),
-                                      foregroundColor: Colors.black,
-                                      elevation: 0,
-                                      shape: RoundedRectangleBorder(
-                                        borderRadius: BorderRadius.circular(12),
-                                        side: const BorderSide(
-                                            color: Colors.black),
-                                      ),
-                                      padding: const EdgeInsets.symmetric(
-                                          vertical: 16, horizontal: 6),
-                                      disabledBackgroundColor: Colors.grey[300],
+                                            ),
+                                          );
+                                        }
+                                      : null,
+                                  style: ElevatedButton.styleFrom(
+                                    backgroundColor: const Color.fromARGB(
+                                        255, 255, 144, 187),
+                                    foregroundColor: Colors.black,
+                                    elevation: 0,
+                                    shape: RoundedRectangleBorder(
+                                      borderRadius: BorderRadius.circular(12),
+                                      side: const BorderSide(
+                                          color: Colors.black),
                                     ),
-                                    child: Text(
-                                      'Schedule session',
-                                      style: GoogleFonts.poppins(
-                                        fontSize: 16,
-                                        fontWeight: FontWeight.w600,
-                                      ),
+                                    padding: const EdgeInsets.symmetric(
+                                        vertical: 18),
+                                    disabledBackgroundColor: Colors.grey[300],
+                                  ),
+                                  child: Text(
+                                    'Schedule session',
+                                    style: GoogleFonts.poppins(
+                                      fontSize: 18,
+                                      fontWeight: FontWeight.w600,
                                     ),
                                   ),
                                 ),
-                                const SizedBox(width: 16),
-                                SizedBox(
-                                  width:
-                                      MediaQuery.of(context).size.width * 0.4,
-                                  child: OutlinedButton(
-                                    onPressed: () {
-                                      Navigator.pop(context);
-                                    },
-                                    style: OutlinedButton.styleFrom(
-                                      side:
-                                          const BorderSide(color: Colors.black),
-                                      shape: RoundedRectangleBorder(
-                                        borderRadius: BorderRadius.circular(12),
-                                      ),
-                                      padding: const EdgeInsets.symmetric(
-                                          vertical: 16, horizontal: 6),
+                              ),
+                              const SizedBox(height: 12),
+                              SizedBox(
+                                width: double.infinity,
+                                child: OutlinedButton(
+                                  onPressed: () {
+                                    Navigator.pop(context);
+                                  },
+                                  style: OutlinedButton.styleFrom(
+                                    side:
+                                        const BorderSide(color: Colors.black),
+                                    shape: RoundedRectangleBorder(
+                                      borderRadius: BorderRadius.circular(12),
                                     ),
-                                    child: Text(
-                                      'Cancel',
-                                      style: GoogleFonts.poppins(
-                                        fontSize: 16,
-                                        fontWeight: FontWeight.w600,
-                                        color: Colors.black,
-                                      ),
+                                    padding: const EdgeInsets.symmetric(
+                                        vertical: 18),
+                                  ),
+                                  child: Text(
+                                    'Cancel',
+                                    style: GoogleFonts.poppins(
+                                      fontSize: 18,
+                                      fontWeight: FontWeight.w600,
+                                      color: Colors.black,
                                     ),
                                   ),
                                 ),
-                              ],
-                            ),
+                              ),
+                            ],
                           ),
                           const SizedBox(height: 24),
                         ],
