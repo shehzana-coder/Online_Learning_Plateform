@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:google_fonts/google_fonts.dart';
-import 'package:firebase_core/firebase_core.dart'; // Firebase core import
+import 'package:firebase_core/firebase_core.dart';
 
 import 'package:myproject/studentsscreens/ssigninselectionscreen.dart';
 import 'package:myproject/studentsscreens/signupselectionscreen.dart';
@@ -27,7 +28,62 @@ class SpeakoraApp extends StatelessWidget {
         ),
         useMaterial3: true,
       ),
+      builder: (context, child) {
+        if (kIsWeb) {
+          return _MobileWebFrame(child: child!);
+        }
+        return child!;
+      },
       home: const SplashScreen(),
+    );
+  }
+}
+
+/// On web, constrains the app to a centered 390x844 mobile frame
+/// so it looks like a phone app instead of stretching full-browser.
+class _MobileWebFrame extends StatelessWidget {
+  final Widget child;
+  const _MobileWebFrame({super.key, required this.child});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: const Color(0xFF1a1a2e), // Dark background outside phone
+      body: Center(
+        child: Container(
+          width: 390,
+          height: 844,
+          clipBehavior: Clip.hardEdge,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(40),
+            boxShadow: [
+              BoxShadow(
+                color: Colors.black.withOpacity(0.6),
+                blurRadius: 40,
+                spreadRadius: 10,
+              ),
+            ],
+          ),
+          child: Stack(
+            children: [
+              // The actual app content
+              child,
+              // Phone frame border overlay
+              IgnorePointer(
+                child: Container(
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(40),
+                    border: Border.all(
+                      color: Colors.white.withOpacity(0.15),
+                      width: 1.5,
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }
