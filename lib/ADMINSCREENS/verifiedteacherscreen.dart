@@ -92,7 +92,7 @@ class _TeacherScreenState extends State<TeacherScreen>
       data: ThemeData(
         colorScheme: _colorScheme,
         textTheme: GoogleFonts.poppinsTextTheme(),
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           elevation: 2,
           shape:
               RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),

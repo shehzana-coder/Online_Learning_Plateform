@@ -11,7 +11,7 @@ final ThemeData lightTheme = ThemeData(
     foregroundColor: Colors.white,
     elevation: 0,
   ),
-  cardTheme: CardTheme(
+  cardTheme: CardThemeData(
     color: Colors.white,
     shadowColor: Colors.black.withOpacity(0.1),
     elevation: 4,
@@ -43,7 +43,7 @@ final ThemeData darkTheme = ThemeData(
     foregroundColor: Colors.pink,
     elevation: 0,
   ),
-  cardTheme: CardTheme(
+  cardTheme: CardThemeData(
     color: Colors.grey[900],
     shadowColor: Colors.pink.withOpacity(0.2),
     elevation: 4,
